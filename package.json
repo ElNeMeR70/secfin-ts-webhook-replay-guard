@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-webhook-replay-guard",
+  "version": "1.0.0",
+  "description": "Validates HMAC-SHA256 signatures paired with bounded Unix timestamp replay windows.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
